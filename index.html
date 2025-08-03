@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeAPI Integration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to PokeAPI Integration</h1>
+    </header>
+    <main>
+        <div>
+            <h2>Pokémon Database</h2>
+            <form id="pokemonForm">
+                <label for="pokemonInput">Type the name or ID of a Pokémon:</label>
+                <input type="text" id="pokemonInput" name="pokemon" placeholder="e.g. pikachu or 25" />    
+                <button type="submit">Search Database</button>
+            </form>  
+            <div id="pokemonResult"></div>
+        </div>
+    </main>
+    <script src="./app.js"></script>
+</body>
+</html>
